@@ -1,0 +1,262 @@
+{
+  "total_complaints": 7987,
+  "open_date_range": [
+    "2022-05-13",
+    "2026-12-18"
+  ],
+  "outcome_counts": {
+    "Unsubstantiated": 2979,
+    "(blank)": 2232,
+    "Founded": 2723,
+    "Unfounded": 29,
+    "Probable": 9,
+    "Suspected": 4,
+    "Unenforcable": 9,
+    "Other": 2
+  },
+  "with_outcome": 5755,
+  "blank_outcome": 2232,
+  "blank_outcome_pct": 27.9,
+  "founded": 2723,
+  "founded_share_with_outcome_pct": 47.3,
+  "founded_share_all_pct": 34.1,
+  "status_counts": {
+    "Closed": 7750,
+    "Case Review": 78,
+    "In Progress": 142,
+    "Canceled": 14,
+    "Ready for Approval": 1,
+    "More Information Required": 1,
+    "Pending": 1
+  },
+  "incident_date_present": 1906,
+  "incident_date_blank": 6081,
+  "initial_response_blank": 3367,
+  "response_pairs_nonnegative": 4577,
+  "response_negative_excluded": 43,
+  "response_median_days": 0.0,
+  "response_same_day": 3348,
+  "response_same_day_pct_of_pairs": 73.1,
+  "response_within_1_day": 4160,
+  "close_pairs": 7764,
+  "close_median_days": 20.0,
+  "close_mean_days": 34.2,
+  "close_p90_days": 75.0,
+  "by_district": [
+    {
+      "district": "1",
+      "n": 482,
+      "with_outcome": 369,
+      "founded": 112,
+      "founded_share_with_outcome_pct": 30.4
+    },
+    {
+      "district": "2",
+      "n": 406,
+      "with_outcome": 316,
+      "founded": 142,
+      "founded_share_with_outcome_pct": 44.9
+    },
+    {
+      "district": "3",
+      "n": 831,
+      "with_outcome": 600,
+      "founded": 271,
+      "founded_share_with_outcome_pct": 45.2
+    },
+    {
+      "district": "4",
+      "n": 999,
+      "with_outcome": 742,
+      "founded": 327,
+      "founded_share_with_outcome_pct": 44.1
+    },
+    {
+      "district": "5",
+      "n": 755,
+      "with_outcome": 517,
+      "founded": 280,
+      "founded_share_with_outcome_pct": 54.2
+    },
+    {
+      "district": "6",
+      "n": 643,
+      "with_outcome": 473,
+      "founded": 257,
+      "founded_share_with_outcome_pct": 54.3
+    },
+    {
+      "district": "7",
+      "n": 619,
+      "with_outcome": 457,
+      "founded": 217,
+      "founded_share_with_outcome_pct": 47.5
+    },
+    {
+      "district": "8",
+      "n": 590,
+      "with_outcome": 393,
+      "founded": 186,
+      "founded_share_with_outcome_pct": 47.3
+    },
+    {
+      "district": "9",
+      "n": 768,
+      "with_outcome": 539,
+      "founded": 286,
+      "founded_share_with_outcome_pct": 53.1
+    },
+    {
+      "district": "10",
+      "n": 1677,
+      "with_outcome": 1183,
+      "founded": 576,
+      "founded_share_with_outcome_pct": 48.7
+    },
+    {
+      "district": "11",
+      "n": 189,
+      "with_outcome": 141,
+      "founded": 63,
+      "founded_share_with_outcome_pct": 44.7
+    }
+  ],
+  "district_10_n": 1677,
+  "top_neighborhoods": [
+    [
+      "Capitol Hill",
+      487
+    ],
+    [
+      "Five Points",
+      432
+    ],
+    [
+      "North Capitol Hill",
+      373
+    ],
+    [
+      "Washington Virginia Vale",
+      330
+    ],
+    [
+      "Hampden",
+      301
+    ],
+    [
+      "West Colfax",
+      268
+    ],
+    [
+      "East Colfax",
+      264
+    ],
+    [
+      "Windsor",
+      248
+    ],
+    [
+      "Kennedy",
+      239
+    ],
+    [
+      "Cheesman Park",
+      234
+    ]
+  ],
+  "distinct_facility_addresses": 3438,
+  "top_facility_addresses": [
+    [
+      "11100 E DARTMOUTH AVE, DENVER, CO 80014",
+      131
+    ],
+    [
+      "7100 E MISSISSIPPI AVE, DENVER, CO 80224",
+      59
+    ],
+    [
+      "1200 S ONEIDA ST, DENVER, CO 80224",
+      47
+    ],
+    [
+      "3300 S TAMARAC DR, DENVER, CO 80231",
+      46
+    ],
+    [
+      "3000 W YALE AVE, DENVER, CO 80219",
+      46
+    ],
+    [
+      "200 N RAMPART WAY, DENVER, CO 80230",
+      45
+    ],
+    [
+      "1955 ARAPAHOE ST, DENVER, CO 80202",
+      42
+    ],
+    [
+      "8000 E 12TH AVE, DENVER, CO 80220",
+      40
+    ],
+    [
+      "1955 N ULSTER ST, DENVER, CO 80220",
+      40
+    ],
+    [
+      "1750 S FEDERAL BLVD, DENVER, CO 80219",
+      34
+    ]
+  ],
+  "addresses_with_5plus": 346,
+  "complaints_at_5plus_addresses": 3607,
+  "distinct_owner_strings_ex_blank": 2493,
+  "top_owners": [
+    [
+      "HOUSING AUTHORITY OF THE CITY & COUNTY OF DENVER",
+      234
+    ],
+    [
+      "LOFT 9 APARTMENTS OWNER LLC",
+      128
+    ],
+    [
+      "PRCP-CO SPYGLASS CREEK LLC",
+      106
+    ],
+    [
+      "AMFP V CENTRAL PARK LLC",
+      83
+    ],
+    [
+      "WAYMAN INVESTORS LLC",
+      64
+    ],
+    [
+      "PBH BREAKERS LLC",
+      63
+    ],
+    [
+      "COMMERCIAL/RESIDENTIAL MASTER",
+      57
+    ],
+    [
+      "GOLDEN SPIKE INC",
+      55
+    ],
+    [
+      "NEW VENTANA LLC",
+      55
+    ]
+  ],
+  "blank_owner": 613,
+  "open_by_year": {
+    "2022": 835,
+    "2023": 1549,
+    "2024": 1678,
+    "2025": 1795,
+    "2026": 2130
+  },
+  "complaints_per_day_derived": 4.75,
+  "span_days": 1681,
+  "initial_response_present": 4620
+}
